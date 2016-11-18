@@ -10,7 +10,7 @@ Here you can access links to R learning resources for different levels and the s
 
 ### Advanced resources
 
-* link 1: description
+* [Regular updates, many ideas etc etc.: r-bloggers](https://www.r-bloggers.com/)
 * link 2: description
 
 ## [Meeting schedule](https://github.com/wageningen/RUsers/wiki/Meeting-schedule)
