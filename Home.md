@@ -1,4 +1,4 @@
-# Welcome to the RWageningen wiki!
+# Welcome to the RUsers wiki page!
 Here you can access links to R learning resources for different levels and the schedule of next meetings.
 
 ## Resources
