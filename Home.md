@@ -13,7 +13,7 @@ Here you can access links to R learning resources for different levels and the s
 * link 1: description
 * link 2: description
 
-## [Schedule](https://github.com/wageningen/RUsers/wiki/Meeting-schedule)
+## [Meeting schedule](https://github.com/wageningen/RUsers/wiki/Meeting-schedule)
 
 ## To bear in mind.
 
