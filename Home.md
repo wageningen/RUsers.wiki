@@ -15,8 +15,10 @@ There are also many specialised mailing list where you could find the solution: 
 
 
 ## Courses
-### WUR courses
-soon
+### [WUR courses](https://www.pe-rc.nl/postgraduate-courses)
+* [Basic Statistics](https://www.pe-rc.nl/postgraduate-courses/basic-statistics)
+* [Introduction to R for Statistical Analysis](https://www.pe-rc.nl/postgraduate-courses/introduction-to-R)
+* [Linear Models](https://www.pe-rc.nl/postgraduate-courses/linear-models)
 
 ### Online Courses
 soon
