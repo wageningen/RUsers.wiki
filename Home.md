@@ -2,11 +2,17 @@
 Here you can access links to R learning resources for different levels and the schedule of next meetings.
 
 ## Resources
+### Useful links
 * [Good practices in R coding](https://google.github.io/styleguide/Rguide.xml): There are many ways to write your code, but when you want to share it, it is better to follow the standars that you can find in this link.
 * [An introduction to R by Longhow Lam](https://cran.r-project.org/doc/contrib/Lam-IntroductionToR_LHL.pdf): if you want to start with R, here you will find the basic commands. I would recommend Chapters 2 to 4, Data objects, Importing data and Data manipulation. 
 * [Advanced R by Hadley Wickham](http://adv-r.had.co.nz/): it covers from basic to advanced level of code.
 * [Quick-R](http://www.statmethods.net/): fast access to functions with examples (plots, modelling functions, etc.)
 * [r-bloggers](https://www.r-bloggers.com/): A blog of blogs. This link gathers posts from ~600 R blogs, so it has about 5-10 post per day. For all levels.
+
+### Getting help in R
+You should keep in mind that most R problems have been already asked and solved somewhere. Thus, if you need to solve a problem in R the first thing to do is just to google it: copy&paste the error that you get, use keywords, avoid names that belong only to your case, etc. However, it is not always very easy to find the solution.
+There are also many specialised mailing list where you could find the solution: for this use [MarkLogic](http://markmail.org/). It allows to search millions of emails across thousands of mailing lists, search using keywords as well as from:, subject:, extension:, and list: constraints, among other features. [Check it out](http://markmail.org/).
+
 
 ## Courses
 ### WUR courses
