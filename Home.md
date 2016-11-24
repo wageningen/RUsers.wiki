@@ -3,6 +3,7 @@ Here you can access links to R learning resources for different levels and the s
 
 ## Resources
 ### Useful links
+* [An Introduction to R](https://cran.r-project.org/doc/manuals/R-intro.pdf): A nice staring point. (Thanks Willem Krugier)
 * [Good practices in R coding](https://google.github.io/styleguide/Rguide.xml): There are many ways to write your code, but when you want to share it, it is better to follow the standars that you can find in this link.
 * [An introduction to R by Longhow Lam](https://cran.r-project.org/doc/contrib/Lam-IntroductionToR_LHL.pdf): if you want to start with R, here you will find the basic commands. I would recommend Chapters 2 to 4, Data objects, Importing data and Data manipulation. 
 * [Advanced R by Hadley Wickham](http://adv-r.had.co.nz/): it covers from basic to advanced level of code.
