@@ -9,11 +9,11 @@ Here you can access links to R learning resources for different levels and the s
 * [Advanced R by Hadley Wickham](http://adv-r.had.co.nz/): it covers from basic to advanced level of code.
 * [Quick-R](http://www.statmethods.net/): fast access to functions with examples (plots, modelling functions, etc.)
 * [r-bloggers](https://www.r-bloggers.com/): A blog of blogs. This link gathers posts from ~600 R blogs, so it has about 5-10 post per day. For all levels.
+* [Using R for Digital Soil Mapping by B. Malone et al.](http://link.springer.com/book/10.1007%2F978-3-319-44327-0): short review soon.
 
 ### Getting help in R
 You should keep in mind that most R problems have been already asked and solved somewhere. Thus, if you need to solve a problem in R the first thing to do is just to google it: copy&paste the error that you get, use keywords, avoid names that belong only to your case, etc. However, it is not always very easy to find the solution.
 There are also many specialised mailing list where you could find the solution. For this reason [MarkLogic](http://markmail.org/) is a nice tool. It allows to search millions of emails across thousands of mailing lists, search using keywords as well as from:, subject:, extension:, and list: constraints, among other features. Check it out [here](http://markmail.org/).
-
 
 ## Courses
 ### WUR courses
