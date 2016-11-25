@@ -30,8 +30,8 @@ Nowadays there are many sources of massive open online courses ([MOOCs](https://
 
 ## [Meeting schedule](https://github.com/wageningen/RUsers/wiki/Meeting-schedule)
 In this link you can access the previous meeting scripts and presentations, as well as the schedule for the next meetings.
-
-## To bear in mind.
+____________________________________________________________________________
+_To bear in mind_
 
 This piece of text is the [Zen of Python](https://github.com/python/peps/blob/master/pep-0020.txt), but applicable to R as well:
 ```
