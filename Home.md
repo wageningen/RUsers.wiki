@@ -26,7 +26,7 @@ There are also many specialised mailing list where you could find the solution. 
 * [Linear Models](https://www.pe-rc.nl/postgraduate-courses/linear-models)
 
 ### Online Courses
-soon
+Nowadays there are many sources of massive open online courses ([MOOCs](https://en.wikipedia.org/wiki/Massive_open_online_course)) that deliver courses on R. The most popular sites are [edX](https://www.edx.org/course?search_query=R), [Coursera](https://www.coursera.org/courses?languages=en&query=R), [Udacity](https://www.udacity.com/courses/all), [Udemy](https://www.udemy.com/courses/search/?ref=home&src=ukw&q=R&lang=en), among [others](https://en.wikipedia.org/wiki/Massive_open_online_course#Notable_providers). Some of them are free and others you have to pay. [I](@angelini75) would like to give a list of R courses here with a review. Thus, I would ask you to share your experience [here](https://github.com/wageningen/RUsers/issues/3).
 
 ## [Meeting schedule](https://github.com/wageningen/RUsers/wiki/Meeting-schedule)
 
