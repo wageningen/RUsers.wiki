@@ -12,11 +12,15 @@ Here you can access links to R learning resources for different levels and the s
 
 ### Getting help in R
 You should keep in mind that most R problems have been already asked and solved somewhere. Thus, if you need to solve a problem in R the first thing to do is just to google it: copy&paste the error that you get, use keywords, avoid names that belong only to your case, etc. However, it is not always very easy to find the solution.
-There are also many specialised mailing list where you could find the solution: for this use [MarkLogic](http://markmail.org/). It allows to search millions of emails across thousands of mailing lists, search using keywords as well as from:, subject:, extension:, and list: constraints, among other features. [Check it out](http://markmail.org/).
+There are also many specialised mailing list where you could find the solution. For this reason [MarkLogic](http://markmail.org/) is a nice tool. It allows to search millions of emails across thousands of mailing lists, search using keywords as well as from:, subject:, extension:, and list: constraints, among other features. Check it out [here](http://markmail.org/).
 
 
 ## Courses
-### [WUR courses](https://www.pe-rc.nl/postgraduate-courses)
+### WUR courses
+#### MSc Courses
+* [MMAT-50303: R for Statistics](https://ssc.wur.nl/Handbook/Course/MAT-50303): The aim of this course is to provide an introduction to R, a computer language and environment for statistics and graphics.
+
+#### [Post-gratuate courses](https://www.pe-rc.nl/postgraduate-courses)
 * [Basic Statistics](https://www.pe-rc.nl/postgraduate-courses/basic-statistics)
 * [Introduction to R for Statistical Analysis](https://www.pe-rc.nl/postgraduate-courses/introduction-to-R)
 * [Linear Models](https://www.pe-rc.nl/postgraduate-courses/linear-models)
