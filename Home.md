@@ -9,6 +9,8 @@ Here you can access links to R learning resources for different levels and the s
 * [Advanced R by Hadley Wickham](http://adv-r.had.co.nz/): it covers from basic to advanced level of code.
 * [Quick-R](http://www.statmethods.net/): fast access to functions with examples (plots, modelling functions, etc.)
 * [r-bloggers](https://www.r-bloggers.com/): A blog of blogs. This link gathers posts from ~600 R blogs, so it has about 5-10 post per day. For all levels.
+
+### Other books that use R
 * [Using R for Digital Soil Mapping by B. Malone et al.](http://link.springer.com/book/10.1007%2F978-3-319-44327-0): short review soon.
 
 ### Getting help in R
